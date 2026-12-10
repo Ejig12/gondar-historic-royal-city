@@ -1064,12 +1064,14 @@ footer h2 {
 }
 
 .history-image {
-    width: 125px;
-    height: 155px;
-    object-fit: cover;
+    width: 180px;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
     border-radius: 10px;
     flex-shrink: 0;
     border: 2px solid var(--gold);
+    background-color: #f0eee6;
 }
 
 .history-text h3 {
@@ -1163,5 +1165,4 @@ footer h2 {
     margin-bottom: 15px;
     display: block;
     background-color: var(--sand);
-}
 }
