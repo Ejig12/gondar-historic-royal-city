@@ -851,8 +851,20 @@ footer h2 {
 @media (max-width: 760px) {
 
     .menu-button {
-        display: block;
-    }
+    display: block;
+}
+
+.nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    padding-bottom: 12px;
+}
+
+.nav-links:target {
+    display: flex;
+}
 
     .nav-links {
         display: none;
@@ -860,10 +872,6 @@ footer h2 {
         width: 100%;
         gap: 0;
         padding-bottom: 12px;
-    }
-
-    .menu-toggle:checked ~ .nav-links {
-        display: flex;
     }
 
     .nav-links a {
